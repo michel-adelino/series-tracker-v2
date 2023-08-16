@@ -11,6 +11,7 @@ import { useTranslations } from 'next-intl'
 import { addData } from '@/lib/firebase/firestore'
 import { useAuth } from '../providers/context'
 import { toast } from '../ui/use-toast'
+import { useUsernameStore } from '@/hooks/useUsername'
 
 const UpdateUsername = ({ }) => {
     const { user } = useAuth()
@@ -20,17 +21,21 @@ const UpdateUsername = ({ }) => {
     const form = useForm<ChangeUsernameType>({
         resolver: valibotResolver(ChangeUsernameValidator)
     })
+    const username = useUsernameStore(state => state.username)
 
     const handleUsernameSubmit = async (data: ChangeUsernameType) => {
         if (!user) return null
         try {
+            await addData(`usernames`, data.username, {
+                uid: user?.uid
+            })
             await addData(`users`, user?.uid, {
                 username: data.username
             })
+
             toast({
                 title: toastTranslate("success"),
                 description: t("toastDescription"),
-
             })
         } catch (error: any) {
             console.error(error)
@@ -53,7 +58,9 @@ const UpdateUsername = ({ }) => {
             </CardTitle>
             <CardDescription>
                 {
-                    t("description")
+                    t("description", {
+                        username: username
+                    })
                 }
             </CardDescription>
         </CardHeader>
@@ -75,9 +82,7 @@ const UpdateUsername = ({ }) => {
                                     <Input  {...field} />
                                 </FormControl>
                                 <FormDescription>
-                                    {
-                                        t("description")
-                                    }
+
                                 </FormDescription>
                                 <FormMessage />
                             </FormItem>
