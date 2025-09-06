@@ -1,4 +1,4 @@
-# Tracker v2
+# Tracker
 
 The aim of the project is to facilitate the tracking of TV series, movies, and many other things in the future. I used to use Notion to keep track of what I've watched, but doing it manually was quite cumbersome. Although there were similar applications, they had their issues. They didn't suffice to meet my needs. So, I wanted to develop an application like this.
 
@@ -41,13 +41,13 @@ While preparing the project, I encountered many challenges. One of the biggest w
 - CI/CD with GitHub actions(every commit to preview or main branch automatically deploy new version to preview or production)
 
 ## Screenshots
+<img width="1526" height="883" alt="262653322-da96ca30-fabd-47d6-b72c-4af34718b816" src="https://github.com/user-attachments/assets/474ff083-6b6b-410e-b001-d03a69b31a39" />
+<img width="1800" height="930" alt="262653098-ca084fbf-d105-4e9a-97bc-97ef93da3a02" src="https://github.com/user-attachments/assets/de316689-f248-4fe9-b6a3-24697b89855a" />
+<img width="1800" height="930" alt="262652892-c4c71cb7-36b6-4131-b7cc-047f5af67baf" src="https://github.com/user-attachments/assets/ae132de8-dcc6-4c4c-95b1-1aa9ce691653" />
+<img width="1800" height="930" alt="262652864-31179e16-4aa4-46bf-86ca-a208b56938ac" src="https://github.com/user-attachments/assets/9ff21174-d0f3-4205-9aec-1410ffcbd7be" />
+<img width="1800" height="930" alt="262652831-992bc261-4795-4f40-a017-c0abf097bf1e" src="https://github.com/user-attachments/assets/29a2afbc-50a2-4037-a6e8-87e42da4364f" />
+<img width="1800" height="930" alt="262652777-d97b9cfc-7054-4663-ae6b-f049ecac34ff" src="https://github.com/user-attachments/assets/81dba534-82b8-43eb-b50a-5164b99d6622" />
 
-![Ekran Görüntüsü - 2023-08-23 10-35-00](https://github.com/dukeofsoftware/series-tracker-v2/assets/89215036/da96ca30-fabd-47d6-b72c-4af34718b816)
-![Ekran Görüntüsü - 2023-08-23 14-14-36](https://github.com/dukeofsoftware/series-tracker-v2/assets/89215036/992bc261-4795-4f40-a017-c0abf097bf1e)
-![Ekran Görüntüsü - 2023-08-23 14-14-18](https://github.com/dukeofsoftware/series-tracker-v2/assets/89215036/c4c71cb7-36b6-4131-b7cc-047f5af67baf)
-![Ekran Görüntüsü - 2023-08-23 14-13-28](https://github.com/dukeofsoftware/series-tracker-v2/assets/89215036/31179e16-4aa4-46bf-86ca-a208b56938ac)
-![Ekran Görüntüsü - 2023-08-23 14-13-50](https://github.com/dukeofsoftware/series-tracker-v2/assets/89215036/ca084fbf-d105-4e9a-97bc-97ef93da3a02)
-![Ekran Görüntüsü - 2023-08-23 14-14-52](https://github.com/dukeofsoftware/series-tracker-v2/assets/89215036/d97b9cfc-7054-4663-ae6b-f049ecac34ff)
 
 
 
@@ -68,7 +68,7 @@ Using `next/dynamic` for import, server-side rendering (SSR), react-query, useMe
 Clone the project:
 
 ```bash
-git clone git@github.com:dukeofsoftware/series-tracker-v2.git
+git clone 
 ```
 
 Navigate to the project directory:
@@ -134,14 +134,3 @@ To run this project, you must add the following environment variables to your `.
 `TMDB_TOKEN=`
 
 `SITE_URL=`
-
-## Related Projects
-
-Here are some related projects:
-
-- [Tracker v1](https://github.com/dukeofsoftware/series-tracker)
-- [TMDB](https://www.themoviedb.org/)
-
-## Feedback
-
-If you have any feedback, please contact us at kozanfurkanemre@gmail.com.
